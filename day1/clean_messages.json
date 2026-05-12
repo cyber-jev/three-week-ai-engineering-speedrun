@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "what is machine learning?"
+    },
+    {
+        "role": "assistant",
+        "content": "ml is a subset of ai."
+    },
+    {
+        "role": "user",
+        "content": "give me an example please."
+    },
+    {
+        "role": "system",
+        "content": "you are helpful."
+    }
+]

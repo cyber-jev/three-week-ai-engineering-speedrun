@@ -1,0 +1,5 @@
+AI Engineering notes
+Day 1: python basics
+This is the third sentence
+Ali is a boy
+Simbi is a girl

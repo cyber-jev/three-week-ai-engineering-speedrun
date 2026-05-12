@@ -1,0 +1,22 @@
+[
+  {
+    "role": "system",
+    "content": "You are a helpful tutor."
+  },
+  {
+    "role": "user",
+    "content": "What is Python?"
+  },
+  {
+    "role": "assistant",
+    "content": "Python is a programming language."
+  },
+  {
+    "role": "user",
+    "content": "Is it good for AI?"
+  },
+  {
+    "role": "assistant",
+    "content": "Yes, it is the most popular language for AI."
+  }
+]
